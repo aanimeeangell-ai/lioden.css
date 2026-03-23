@@ -1,0 +1,13 @@
+body {
+  background: url('https://image2url.com/r2/default/images/1774298735763-85df78ac-0e4e-4ea5-b235-db42fe120246.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+#container, .container {
+  background: transparent;
+}
+
+.boxcontainer {
+  background: rgba(255,255,255,0.75);
+  border-radius: 10px;
+}
